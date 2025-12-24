@@ -1,0 +1,268 @@
+/* 基本設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    background-color: #050505;
+    color: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ヘッダー */
+header {
+    padding: 20px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fff;
+}
+
+/* ヒーローセクション */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #050505 100%);
+}
+
+.sub-title {
+    color: #00d4ff;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(32px, 8vw, 64px);
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+h1 span {
+    background: linear-gradient(90deg, #00d4ff, #0055ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.description {
+    color: #888;
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+/* ボタン */
+.cta-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.main-btn {
+    background: #fff;
+    color: #000;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.sec-btn {
+    border: 1px solid #333;
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255,255,255,0.1);
+}
+
+/* --- 追加分 --- */
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+/* Features */
+.features {
+    padding: 100px 0;
+    background-color: #0d0d0d;
+}
+
+.feature-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.feature-card {
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    flex: 1;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    border: 1px solid #00d4ff;
+}
+
+.feature-card .icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #888;
+    font-size: 14px;
+}
+
+/* Works */
+.works {
+    padding: 100px 0;
+}
+
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.work-item {
+    aspect-ratio: 16/9;
+    background: #222;
+    border-radius: 10px;
+}
+
+/* Contact */
+.contact {
+    padding: 150px 0;
+    background: linear-gradient(180deg, #050505 0%, #001a33 100%);
+}
+
+.contact-box {
+    text-align: center;
+    background: #111;
+    padding: 60px;
+    border-radius: 30px;
+    border: 1px solid #222;
+}
+
+.contact-box h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.contact-box p {
+    margin-bottom: 40px;
+    color: #888;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #444;
+    font-size: 12px;
+}
+
+/* --- レスポンシブ対応 (画面幅768px以下) --- */
+@media (max-width: 768px) {
+    /* ヘッダーのナビゲーションを非表示にするか調整 */
+    nav ul {
+        display: none; /* 本来はハンバーガーメニューにしますが、一旦非表示でスッキリさせます */
+    }
+
+    /* ヒーローセクションの文字サイズを小さく */
+    h1 {
+        font-size: 36px;
+    }
+
+    /* 特徴（Features）を縦並びに変える */
+    .feature-grid {
+        flex-direction: column; /* 横並びから縦並びへ */
+        gap: 20px;
+    }
+
+    /* 実績（Works）を2列、または1列に変える */
+    .works-grid {
+        grid-template-columns: 1fr; /* 1列に */
+    }
+
+    /* お問い合わせボックスの余白を調整 */
+    .contact-box {
+        padding: 40px 20px;
+    }
+
+    .contact-box h2 {
+        font-size: 28px;
+    }
+}
+
+/* --- アニメーションの準備 --- */
+
+/* 1. 最初は透明で、少し下に下げておく */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out; /* 0.8秒かけて動く */
+}
+
+/* 2. 画面内に入った時に付与するクラス（表示状態） */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}

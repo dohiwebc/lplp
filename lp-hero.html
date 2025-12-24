@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LP Hero Section</title>
+    <link rel="stylesheet" href="lp-hero.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+JP:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">PORTFOLIO</div>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#works">Works</a></li>
+                    <li><a href="#contact" class="nav-btn">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="sub-title">Web Design & AI Development</p>
+            <h1>AIを味方につけ、<br><span>理想のWeb</span>を形にする。</h1>
+            <p class="description">
+                デザインからシステム構築まで。圧倒的なスピードとクオリティで、<br>
+                あなたのビジネスを次のステージへ加速させます。
+            </p>
+            <div class="cta-group">
+                <a href="#" class="main-btn">制作実績を見る</a>
+                <a href="#" class="sec-btn">サービス詳細</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Me</h2>
+            <div class="feature-grid">
+                <div class="feature-card reveal">
+                    <div class="icon">⚡</div>
+                    <h3>High Speed</h3>
+                    <p>AIを活用した独自のワークフローにより、通常の2倍以上のスピードで納品可能です。</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="icon">🛠️</div>
+                    <h3>Full Stack</h3>
+                    <p>デザインだけでなく、Firebaseを用いたシステム構築まで一気通貫で対応します。</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="icon">📈</div>
+                    <h3>Result-Driven</h3>
+                    <p>単なる制作に留まらず、ビジネスの成果に直結する設計を提案します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="works" class="works">
+        <div class="container">
+            <h2 class="section-title">Works</h2>
+            <div class="works-grid">
+                <div class="work-item reveal"></div>
+                <div class="work-item reveal"></div>
+                <div class="work-item reveal"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-box reveal"> <h2>Start a Project</h2>
+                <p>あなたのアイデアを形にするお手伝いをさせてください。</p>
+                <a href="mailto:example@mail.com" class="main-btn">お問い合わせはこちら</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 PORTFOLIO. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        // 最初の表示チェック
+        reveal();
+    </script>
+</body>
+</html>
